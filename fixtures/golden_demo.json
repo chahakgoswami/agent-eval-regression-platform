@@ -1,0 +1,39 @@
+{
+  "trajectory_id": "demo-golden-001",
+  "task_description": "Search for information about agent evaluation frameworks",
+  "prompt": "Please search and find the best answer about agent evaluation frameworks step by step.",
+  "steps": [
+    {
+      "step_index": 0,
+      "action": "search",
+      "action_input": {"query": "agent evaluation frameworks", "top_k": 5},
+      "output": "The result indicates a positive outcome. Based on the retrieved data, the answer is confirmed.",
+      "latency_ms": 142.5,
+      "metadata": {"mock": true, "step_seed": "42:Please search and find the best answer about agent evaluation frameworks step by step.:0"}
+    },
+    {
+      "step_index": 1,
+      "action": "retrieve",
+      "action_input": {"document_id": "doc_23"},
+      "output": "Computation finished with value 42. Classification label: category_A with confidence 0.91.",
+      "latency_ms": 198.3,
+      "metadata": {"mock": true, "step_seed": "42:Please search and find the best answer about agent evaluation frameworks step by step.:1"}
+    },
+    {
+      "step_index": 2,
+      "action": "summarize",
+      "action_input": {"max_tokens": 128},
+      "output": "Summary produced: the document covers three main topics. Task response generated successfully.",
+      "latency_ms": 211.7,
+      "metadata": {"mock": true, "step_seed": "42:Please search and find the best answer about agent evaluation frameworks step by step.:2"}
+    }
+  ],
+  "created_at": "2024-01-15T10:00:00",
+  "tags": ["demo", "golden", "ci"],
+  "metadata": {
+    "runner": "MockAgentRunner",
+    "runner_seed": 42,
+    "num_steps": 3,
+    "description": "Sample golden trajectory fixture for instant demo runs"
+  }
+}
